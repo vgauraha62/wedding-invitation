@@ -1,3 +1,5 @@
 firebase-debug.log
+.firebase/
+.gh-token.txt
 gh-token.txt
-firebase-debug.log
+node_modules/
